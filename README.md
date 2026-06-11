@@ -45,4 +45,3 @@ CRM-System
 │
 └── README.md
 
-[Your Name]
