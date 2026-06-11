@@ -32,6 +32,17 @@ Contains the Java Swing and MySQL implementation of the CRM System, including ro
 - Eclipse IDE
 - XAMPP
 
-## Author
+CRM-System
+│
+├── SRS
+│   └── CRM_SRS.pdf
+│
+├── Implementation
+│   ├── src
+│   ├── database
+│   ├── README.md
+│   └── crm_system.sql
+│
+└── README.md
 
 [Your Name]
